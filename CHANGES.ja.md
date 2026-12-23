@@ -1,3 +1,9 @@
+**v0.4.1 (2026-12-23)**
+
+* README を reStructuredText (.rst) から Markdown (.md) に変換しました。
+  pypi.org の厳格なHTMLレンダリングを回避します。
+
+
 **v0.4.0 (2026-12-23)**
 
 * Python 3.10のサポートを終了しました。
