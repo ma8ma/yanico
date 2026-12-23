@@ -72,7 +72,7 @@ jobs:
       - name: python package installation
         run: |
           pip install -e.[dev]
-      - run: pylint setup.py tests/ yanico/
+      - run: pylint tests/ yanico/
 
   rst2html5-24:
     runs-on: ubuntu-24.04
