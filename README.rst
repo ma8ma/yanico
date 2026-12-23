@@ -39,10 +39,10 @@ Feature
 
 Requirement
 -----------
-* Python_ (バージョン3.10以降)
-* pip_ (バージョン10以降)
-* setuptools_ (バージョン 61.0.0 以降)
-* setuptools_scm_
+* Python_ (バージョン3.11以降)
+* pip_
+* setuptools_ (バージョン 80 以降)
+* setuptools_scm_ (バージョン 8 以降)
 * サードパーティ製のHTTPライブラリ(予定)
 
 .. _Python: https://www.python.org/
@@ -128,15 +128,14 @@ Code formatting
 What's New
 ----------
 
+**v0.4.0 (2026-12-23)**
+
+* Python 3.10のサポートを終了しました。
+
+
 **v0.3.0 (2025-12-23)**
 
 * Python 3.9のサポートを終了しました。
-
-
-**v0.2.0 (2024-12-31)**
-
-* Python 3.8のサポートを終了しました。
-* `user_session` を直接指定するセッションタイプ `__token__` を追加しました。
 
 
 以前のバージョンでの変更は `CHANGES.ja.md`_ を見てください。
@@ -149,7 +148,7 @@ TODO
 * コマンドを追加する方法のドキュメントを書く (v1.0.0までには書く)
 
 
-Copyright (C) 2015-2025 Masayuki Yamamoto
+Copyright (C) 2015-2026 Masayuki Yamamoto
 
 
 .. References

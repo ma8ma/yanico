@@ -16,7 +16,6 @@
 import configparser
 import os.path
 
-
 CONFIG_FILENAME = ".yanico.conf"
 
 
